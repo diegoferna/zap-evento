@@ -1,0 +1,12 @@
+---
+alwaysApply: true
+---
+# Postgres Best Practices
+
+Guidelines and best practices for working with Postgres, covering schema design, indexing, query optimization, and common pitfalls.
+
+## References
+
+| Area           | Resource                          | When to Use                                      |
+| -------------- | --------------------------------- | ------------------------------------------------ |
+| Schema Design  | `references/schema-design.md`     | Designing tables, choosing data types, normalizing |
